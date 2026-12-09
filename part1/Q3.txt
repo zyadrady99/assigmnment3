@@ -1,0 +1,7 @@
+--HowDoes Node.js Handle Asynchronous Operations UndertheHood ?:node.js uses engine to execute js code and Libuv
+to Handle asynchronous operations.
+--when asynchronous operations is requested node.js delegates it to the operating system or Libuvis thread pool.
+Meanwhile, the Main thread continues executing other javascript code.
+--when the operation completes, its callback becomes redy to be executed. 
+The event loops schedules the callback when the call stack is empty.
+

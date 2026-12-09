@@ -1,0 +1,5 @@
+Node.js handles blocking operations by executing them synchronously on the main thread
+which prevents other JavaScript code from running until the operation finishes.
+For non-blocking operations Node.js uses asynchronous mechanisms provided by the Operating System or Libuv. 
+This allows the main thread to continue executing other code while the operation is running. 
+Once completed the callback is scheduled by the Event Loop.

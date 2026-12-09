@@ -1,0 +1,5 @@
+Libuv:is a C library that provides asynchronous I/O operations and the Event loop in Node.js
+Main role : 
+1-providing the event loop
+2-managing the thread pool 
+3-handling asynchronous I/O operations

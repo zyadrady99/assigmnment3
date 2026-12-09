@@ -1,0 +1,3 @@
+call stack : executes js funcation usaing the lifo principle
+Event queue:holds callbacks wating to be execute
+event loop:monitors the call stack and schedules callbacks from the queues whe they are redy

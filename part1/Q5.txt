@@ -1,0 +1,3 @@
+The Node.js Thread Pool is a group of worker threads provided by Libuv
+to handle certain time-consuming operations such as File System DNS Crypto and Compression operations.
+The default Thread Pool size is 4 threads.

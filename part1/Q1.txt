@@ -1,0 +1,2 @@
+Event loop : is a mechanism in Node.js that handles asynchronous OP and allow js to preform non-backing I/O operations.
+it checks the call stack  and excutes callbacks when they are redy and the call stack is empty.
